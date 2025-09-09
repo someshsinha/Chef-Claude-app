@@ -1,0 +1,154 @@
+/* ===== Base & Layout ===== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+#root{
+  display:flex;
+  background-color: #e6e4e4;
+  flex-direction:column;
+  min-height:100vh;
+  min-width: 100vw;
+  align-items:center;
+}
+.Header{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size: 2rem;
+  padding-top:0.5rem;
+  font-family:"Inter",sans-serif;
+  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.06); background-color:white;
+  min-width:100vw;
+}
+.Fullscreen{
+  min-height:100vh;
+  border:solid red;
+}
+.Chef{
+  margin-left:0.5rem;
+}
+.Main{
+  /*flex:1;*/
+  background-color: #e6e4e4;
+  min-width:100vw;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  /*border:solid red;*/
+}
+
+.Form{
+  padding-top:6rem;
+  padding-bottom:5rem;
+  /*border:solid red;*/
+}
+.Form>input{
+  box-sizing:border-box;
+  min-width:30rem;
+  padding-left:0.75rem;
+  padding-right:0.75rem;
+  border:solid black 1px;
+}
+.Form>button{
+  margin-left:0.5rem;
+  padding-left:2.5rem;
+  padding-right:2.5rem;
+  color:white;
+  border:none;
+  background-color: #070707;
+}
+.Form>button,.Form>input{
+  box-sizing:border-box;
+  /*border: none;*/
+  /*outline: none;*/
+  height:3rem;
+  border-radius:0.75rem;
+  font-size: 1rem;
+}
+.Itemlist{
+  display:flex;
+  flex-direction:column;
+  /*justify-content:flex-start;*/
+  align-items:center;
+  /*border:solid red;*/
+  list-style-position: inside;
+}
+.Itemlist>.Inbetween>h2{
+  font-size:2.5rem;
+  font-family:"Inter",sans-serif;
+  margin-bottom:2rem;
+}
+.Itemlist>.Inbetween>li{
+  font-size:1.25rem;
+  font-family:"Inter",sans-serif;
+  margin-bottom:0.5rem;
+}
+
+.bottomElement{
+  margin-top:12rem;
+  /*margin-bottom:2rem;*/
+  display:flex;
+  justify-content:space-between;
+  background-color: #c8c3c3;
+  padding:2rem;
+  align-items:flex-end;
+  border-radius:1rem;
+  font-family:"Inter",sans-serif;
+}
+.First{
+  margin-right:6rem;
+}
+.First h3{
+  margin-bottom:0.75rem;
+}
+.First p{
+  color: #696868;
+}
+.Second>button{
+  /*min-width:2rem;*/
+  font-size: 1rem;
+  padding:0.5rem;
+  background-color: #cb592d;
+  border:none;
+  outline:none;
+  border-radius:0.5rem;
+  color:white;
+}
+.Response{
+  margin-top:3rem;
+  padding-left:10rem;
+  margin-right:5rem;
+}
+.Response>h1{
+  font-size:2.5rem;
+  margin-bottom:1.5rem;
+  align-content: center;
+}
+.Response>p {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.Response>h3{
+  font-size: 1.5rem;
+  margin-top:1.5rem;
+  margin-bottom:1.5rem;
+}
+.Response>ul>li{
+  font-size:1.25rem;
+  margin-bottom:1.5rem;
+}
+.Response>ol>li{
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+
+
+
+
